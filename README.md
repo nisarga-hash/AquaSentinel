@@ -19,19 +19,19 @@ AquaSentinel/
 ├── data/
 │   └── WDSEventDB/                 # Obtain separately; not committed
 ├── models/
-│   └── aquasentinel_demo_model.joblib
+│   └── aquasentinel\_demo\_model.joblib
 └── notebooks/
-    └── AquaSentinel_explore_data_cleaned.ipynb
+    └── AquaSentinel\_explore\_data\_cleaned.ipynb
 ```
 
 ## Dataset
 
 The notebook uses **WDSEventDB**, containing clean and leakage sensor observations.
 
-- Dataset DOI: https://doi.org/10.5281/zenodo.17547955
-- Expected location: `data/WDSEventDB/`
-- Expected folders: `Clean/` and `Leakage/`
-- Expected files: `CleanData.xlsx`, `LeakEvent1.xlsx`, `LeakEvent2.xlsx`, and `LeakEvent3.xlsx`
+* Dataset DOI: https://doi.org/10.5281/zenodo.17547955
+* Expected location: `data/WDSEventDB/`
+* Expected folders: `Clean/` and `Leakage/`
+* Expected files: `CleanData.xlsx`, `LeakEvent1.xlsx`, `LeakEvent2.xlsx`, and `LeakEvent3.xlsx`
 
 The dataset is not included in this repository. Download it from its source and place the extracted files in the expected directory structure. Review the dataset's licence and terms before redistributing it.
 
@@ -41,17 +41,17 @@ Run these commands from the project root in Windows Command Prompt:
 
 ```cmd
 python -m venv .venv
-.venv\Scripts\activate
+.venv\\Scripts\\activate
 python -m pip install -r requirements.txt
 ```
 
 Open the notebook:
 
 ```cmd
-.venv\Scripts\python.exe -m notebook
+.venv\\Scripts\\python.exe -m notebook
 ```
 
-Open `notebooks/AquaSentinel_explore_data_cleaned.ipynb` and run the cells from top to bottom.
+Open `notebooks/AquaSentinel\_explore\_data\_cleaned.ipynb` and run the cells from top to bottom.
 
 The notebook resolves project paths relative to the project root, so it can be opened from the root folder or its `notebooks` subfolder.
 
@@ -60,7 +60,7 @@ The notebook resolves project paths relative to the project root, so it can be o
 After the dataset and demonstration model are available:
 
 ```cmd
-.venv\Scripts\python.exe -m streamlit run app.py
+.venv\\Scripts\\python.exe -m streamlit run app.py
 ```
 
 ## Notebook workflow
@@ -78,4 +78,33 @@ The demonstration model is fitted on all available observations for use by the a
 
 ## Technologies
 
-Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Joblib, Jupyter Notebook, and Streamlit.
+Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Joblib, Jupyter Notebook, and Streamlit. 
+
+
+
+
+
+
+
+\## Application Screenshots
+
+
+
+\### Application Overview
+
+!\[AquaSentinel Application](screenshots/app\_overview.png)
+
+
+
+\### Sensor Input Interface
+
+!\[Sensor Inputs](screenshots/sensor\_inputs.png)
+
+
+
+\### Leakage Prediction Result
+
+!\[Prediction Result](screenshots/prediction\_result.png)
+
+
+
