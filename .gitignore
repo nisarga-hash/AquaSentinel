@@ -1,0 +1,34 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+*.log
+
+# Raw benchmark data and generated intermediate dataset
+data/WDSEventDB/
+data/WDSEventDB.zip
+data/day2_engineered_dataset.csv
+
+# Intermediate experiment models
+models/random_forest_*.joblib
+models/rf_tuned_*.joblib
+
+# Keep the app's demonstration model trackable if you choose to include it
+# (review repository size and dataset/model redistribution terms first)
+# Backup files
+.gitignore_backup
+README_backup.md
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+
+# Temporary notebooks and experiment outputs
+notebooks/explore_data.ipynb
+notebooks/Untitled.ipynb
+notebooks/*.png
+notebooks/*.csv
